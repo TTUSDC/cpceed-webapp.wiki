@@ -75,7 +75,6 @@ It isn't what we would want to release to the public, but we would be able to st
 
 ## Professor Meetings: 4
 - Professor’s Name
-- Course Name
 - Date of Meeting
 
 ## Adviser/Faculty/Staff Meetings: 1
